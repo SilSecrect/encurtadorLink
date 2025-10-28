@@ -11,13 +11,13 @@ function App() {
   return (
     <section className=' bg-[#f5f5f5] h-[100vh] relative p-15'>
       <div className='flex justify-center items-center '>
-        <Card className="w-full sm:w-[60%] md:w-[35%] h-[60vh]">
-          <CardHeader>
+        <Card className="w-full sm:w-[80%] md:w-[35%] h-[100%] p-5">
+          <CardHeader >
             <CardTitle className='font-medium text-[15px] sm:text-[20px] flex gap-5'>
               <Link /> Novo Link
             </CardTitle>
-            <CardDescription>
-              Faça da sua URL mais flexivel conosco
+            <CardDescription className="text-[10px] sm:text-[14px]">
+              <p>Faça da sua URL mais flexivel conosco</p>
             </CardDescription>
             <CardAction>
               <Button variant="link"> <Github /> GitHub</Button>
@@ -43,13 +43,13 @@ function App() {
                     id="Link"
                     type="text"
                     placeholder="http://localhost:8080"
-                    
+
                   />
                 </div>
               </div>
-   
-                <Button type="submit" className="w-full cursor-pointer mt-50 bg-[#2C46B1]"> Salvar Link </Button>
-             
+
+              <Button type="submit" className="w-full cursor-pointer mt-50 bg-[#2C46B1]"> Salvar Link </Button>
+
             </form>
           </CardContent>
         </Card>
